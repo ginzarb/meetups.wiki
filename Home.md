@@ -1,1 +1,1 @@
-Welcome to the meetups wiki!
+* [第0回](https://github.com/ginzarb/meetups/wiki/%E7%AC%AC0%E5%9B%9E)
