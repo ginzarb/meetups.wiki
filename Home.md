@@ -6,3 +6,4 @@
 * [第5回](https://github.com/ginzarb/meetups/wiki/%E7%AC%AC5%E5%9B%9E)
 * 第6回は忘年会でした
 * [第7回](https://github.com/ginzarb/meetups/wiki/%E7%AC%AC7%E5%9B%9E)
+* [第8回](https://github.com/ginzarb/meetups/wiki/%E7%AC%AC8%E5%9B%9E)
